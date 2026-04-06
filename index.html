@@ -9,44 +9,53 @@
 </head>
 
 <body>
-    <form name="info">
-        <input required type="text" name="name" id="name" placeholder="Your name">
-        <input required type="text" name="number" id="number" placeholder="Card number"
-        inputmode="numeric" pattern="[0-9]{16}" title="Card number must be exactly 16 digits" maxlength="16">
-        <select required name="bank" id="bank">
-            <option disabled selected value="">Select a bank</option>
-            <option value="bank1">Bank 1</option>
-            <option value="bank2">Bank 2</option>
-            <option value="bank3">Bank 3</option>
-        </select>
-        <label for="processor1">Processor 1</label>
-        <input required type="radio" name="processor" id="processor1" value="processor1">
-        <label for="processor2">Processor 2</label>
-        <input required type="radio" name="processor" id="processor2" value="processor2">
-        <label for="processor3">Processor 3</label>
-        <input required type="radio" name="processor" id="processor3" value="processor3">
-        <select required name="month" id="month">
-            <option value="01">01</option>
-            <option value="02">02</option>
-            <option value="03">03</option>
-            <option value="04">04</option>
-            <option value="05">05</option>
-            <option value="06">06</option>
-            <option value="07">07</option>
-            <option value="08">08</option>
-            <option value="09">09</option>
-            <option value="10">10</option>
-            <option value="11">11</option>
-            <option value="12">12</option>
-        </select>
-        <select required name="year" id="year">
-            <option value="26">26</option>
-            <option value="27">27</option>
-            <option value="28">28</option>
-            <option value="29">29</option>
-        </select>
-        <input type="submit" value="Submit">
-    </form>
+<form name="info">
+    <input required type="text" name="name" id="name" placeholder="Your name">
+    <input required type="text" name="number" id="number" placeholder="Card number"
+    inputmode="numeric" pattern="[0-9]{16}" title="Card number must be exactly 16 digits" maxlength="16">
+    <select required name="bank" id="bank">
+        <option disabled selected value="">Select a bank</option>
+        <option value="bank1">Bank 1</option>
+        <option value="bank2">Bank 2</option>
+        <option value="bank3">Bank 3</option>
+    </select>
+    <div class="radio-group">
+        <div class="radio-wrapper">
+            <input required type="radio" name="processor" id="processor1" value="processor1">
+            <label for="processor1">Processor 1</label>
+        </div>
+        <div class="radio-wrapper">
+            <input required type="radio" name="processor" id="processor2" value="processor2">
+            <label for="processor2">Processor 2</label>
+        </div>
+        <div class="radio-wrapper">
+            <input required type="radio" name="processor" id="processor3" value="processor3">
+            <label for="processor3">Processor 3</label>
+        </div>
+    </div>
+    <select required name="month" id="month">
+        <option value="01">01</option>
+        <option value="02">02</option>
+        <option value="03">03</option>
+        <option value="04">04</option>
+        <option value="05">05</option>
+        <option value="06">06</option>
+        <option value="07">07</option>
+        <option value="08">08</option>
+        <option value="09">09</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+    </select>
+    <select required name="year" id="year">
+        <option value="26">26</option>
+        <option value="27">27</option>
+        <option value="28">28</option>
+        <option value="29">29</option>
+    </select>
+    <input type="submit" value="Submit">
+</form>
+
 
     <div class="card">
         <div class="card-bank" id="cardBank">Bank</div>
